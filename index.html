@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Catalogue</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 40px;
+            color: black;
+            margin: 0;
+        }
+
+        .header p {
+            color: gray;
+            font-size: 16px;
+            margin: 10px 0 0 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table thead {
+            background-color: #333;
+            color: white;
+        }
+
+        table th {
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        table td {
+            padding: 12px;
+            border: 1px solid #ccc;
+        }
+
+        .book-cover {
+            width: 60px;
+            height: 90px;
+        }
+
+        .cart {
+            background-color: rgb(38, 104, 226);
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .cart:hover {
+            background-color: rgb(0, 44, 139);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Book Catalogue</h1>
+            <p>Explore Our Collection of Books</p>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Cover Page</th>
+                    <th>Book Title</th>
+                    <th>Author Name</th>
+                    <th>Publisher</th>
+                    <th>Price</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td><img src="hob.png" alt="The Hobbit" class="book-cover"></td>
+                    <td>The Hobbit</td>
+                    <td>J.R.R. Tolkien</td>
+                    <td>Allen & Unwin</td>
+                    <td>₹350</td>
+                    <td><button class="cart">Add to Cart</button></td>
+                </tr>
+                <tr>
+                    <td><img src="jane.png" alt="Jane Eyre" class="book-cover"></td>
+                    <td>Jane Eyre</td>
+                    <td>Charlotte Brontë</td>
+                    <td>Smith, Elder & Co</td>
+                    <td>₹150</td>
+                    <td><button class="cart">Add to Cart</button></td>
+                </tr>
+                <tr>
+                    <td><img src="heights.png" alt="Wuthering Heights" class="book-cover"></td>
+                    <td>Wuthering Heights</td>
+                    <td>Emily Brontë</td>
+                    <td>Thomas Cautley Newby</td>
+                    <td>₹300</td>
+                    <td><button class="cart">Add to Cart</button></td>
+                </tr>
+                <tr>
+                    <td><img src="lor.png" alt="The Lord of the Rings" class="book-cover"></td>
+                    <td>The Lord of the Rings</td>
+                    <td>J.R.R. Tolkien</td>
+                    <td>Allen & Unwin</td>
+                    <td>₹450</td>
+                    <td><button class="cart">Add to Cart</button></td>
+                </tr>
+                <tr>
+                    <td><img src="bnw.png" alt="Brave New World" class="book-cover"></td>
+                    <td>Brave New World</td>
+                    <td>Aldous Huxley</td>
+                    <td>Chatto & Windus</td>
+                    <td>₹300</td>
+                    <td><button class="cart">Add to Cart</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
+
+
+
